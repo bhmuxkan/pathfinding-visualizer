@@ -1,5 +1,5 @@
 # 🧭 Pathfinding Visualizer – Interactive Algorithm Playground 
-
+ 
 ![React](https://img.shields.io/badge/Built%20with-React-61DAFB?logo=react&logoColor=white)
 ![Parcel](https://img.shields.io/badge/Bundler-Parcel-E96195?logo=parcel&logoColor=white)
 ![Algorithms](https://img.shields.io/badge/Algorithms-Dijkstra%20%7C%20A*%20%7C%20BFS%20%7C%20DFS-purple)
@@ -7,13 +7,32 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 ![Built with ❤️](https://img.shields.io/badge/Built%20with-%E2%9D%A4-red)
-
+ 
 A simple and interactive tool to explore how pathfinding algorithms work. Built with React and Parcel, it lets you visualize popular algorithms like Dijkstra, A*, BFS, and DFS on a responsive, customizable grid.
 You can draw walls, drag start/end nodes, watch each algorithm search in real-time, and compare their results side by side.
-
-
+ 
 *Click. Drag. Visualize. Done.*
-
+ 
+---
+ 
+## 📸 Screenshots
+ 
+### Dijkstra
+ 
+![Dijkstra on a maze](screenshots/dijkstra.png)
+ 
+### A*
+ 
+![A* on a maze](screenshots/astar.png)
+ 
+### BFS
+ 
+![BFS on a maze](screenshots/bfs.png)
+ 
+### DFS
+ 
+![DFS on a maze](screenshots/dfs.png)
+ 
 ---
 
 ## ✨ What You Can Do
